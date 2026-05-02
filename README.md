@@ -46,11 +46,11 @@ npm install
 cd ..
 ```
 
-### 2. Start Ganache
+### 2. Start Ganache(in another terminal window)
 
 **Option A: Ganache CLI**
 ```bash
-ganache-cli
+ganache-cli()
 ```
 
 **Option B: Ganache GUI**
@@ -88,6 +88,7 @@ This will:
 cd ngo-frontend
 npm run dev
 ```
+Instead of ganache,we can also use tesnets like sepolia or goerli etc. If using those,have sufficient test faucets to test it.
 
 Open http://localhost:5173 in your browser.
 
@@ -253,9 +254,7 @@ This is a hackathon project. Feel free to fork and improve!
 
 ## 📧 Support
 
-For questions or issues, please check:
-- `ARCHITECTURE.md` for technical details
-- `HACKATHON_WINNING_STRATEGY.md` for presentation tips
+For questions or issues, please mail me:mercia.jeno@gmail.com
 
 ---
 

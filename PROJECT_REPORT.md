@@ -357,29 +357,16 @@ This project successfully demonstrates how blockchain technology can revolutioni
 
 1. **Complete Transparency:** Every transaction is visible and verifiable
 2. **Immutable Records:** No one can tamper with donation history
-3. **Fraud Detection:** AI-powered anomaly detection flags suspicious activities
-4. **Real-time Tracking:** Live updates from donor to orphanage
-5. **Accountability:** Every actor is responsible for their actions
+3. **Fraud Detection:** Rule-based anomaly detection flags suspicious activities
+4. **Accountability:** Every actor is responsible for their actions
 
 The collaboration with **IBM Bob** significantly accelerated development, providing expert guidance on blockchain integration, analytics implementation, and best practices.
-
----
-
-## 🙏 Acknowledgments
-
-- **IBM Bob:** AI coding assistant for development support
-- **Ethereum Foundation:** For blockchain infrastructure
-- **MetaMask:** For wallet integration
-- **React Team:** For the frontend framework
-- **Solidity Community:** For smart contract resources
 
 ---
 
 ## 📞 Contact & Resources
 
 **Project Repository:** github.com/merciajeno/SupplyChain 
-**Demo Video:**[ \[Video Link\]  ](https://www.veed.io/view/9358b343-7cbf-4a16-8903-a40b0c1e326d?source=editor&panel=share)
-**Live Demo:** [Deployment Link]  
 **Documentation:** This report
 
 ---
